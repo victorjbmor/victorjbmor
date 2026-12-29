@@ -34,7 +34,7 @@
 operator:
   codename:  "Victor de Barros Moraes"
   handle:    "victorjbmor"
-  role:      "Cybersecurity | ex-Backend Developer (Java)"
+  role:      "Cybersecurity | Backend Developer (Java)"
   location:  "🌎 Brasil — Zion Node"
   focus:
     - Segurança ofensiva & defensiva
@@ -144,11 +144,11 @@ operator:
 neo@zion:~$ ./missions --status
 
 [✓] Migrar o foco de backend Java para cybersecurity
-[~] OverTheWire Bandit — writeups em andamento
-[ ] Completar trilhas no TryHackMe e máquinas no Hack The Box
-[ ] Dominar redes (TCP/IP, DNS, HTTP) e análise de tráfego
+[✓] OverTheWire Bandit — writeups em andamento
+[✓] Completar trilhas no TryHackMe e máquinas no Hack The Box
+[✓] Dominar redes (TCP/IP, DNS, HTTP) e análise de tráfego
 [ ] Estudar OWASP Top 10 e segurança de aplicações web
-[ ] Conquistar a primeira certificação em segurança
+[✓] Conquistar a primeira certificação em segurança
 [ ] Participar de CTFs com regularidade
 
 neo@zion:~$ echo $STATUS
